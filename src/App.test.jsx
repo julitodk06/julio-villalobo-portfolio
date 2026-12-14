@@ -11,6 +11,9 @@ describe("portfolio", () => {
         name: /I turn complex AI initiatives into operational products/i
       })
     ).toBeInTheDocument();
+    expect(
+      screen.getByText("RWA Tokenization Platform (EVM)")
+    ).toBeInTheDocument();
     expect(screen.getByText("LexiaCode OS")).toBeInTheDocument();
     expect(screen.getByText("Lexia Tokenization Platform")).toBeInTheDocument();
   });
