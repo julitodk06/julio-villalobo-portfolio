@@ -86,7 +86,16 @@ export const projects = [
       "Role-based access control (RBAC) middleware, JWT authentication, and structured approval gates",
       "Security hardening with CORS restrictions, input sanitization, rate limiting, and automated Vitest regression suites"
     ],
-    stack: ["React 19", "TypeScript", "Node.js", "Express", "Prisma", "PostgreSQL", "SQLite", "Tailwind CSS"],
+    stack: [
+      "React 19",
+      "TypeScript",
+      "Node.js",
+      "Express",
+      "Prisma",
+      "PostgreSQL",
+      "SQLite",
+      "Tailwind CSS"
+    ],
     links: [
       {
         label: "Architecture case study",
@@ -107,7 +116,16 @@ export const projects = [
       "Real-time market feeds integrating Binance P2P/Spot, Bybit, and local CriptoYa exchange gateways",
       "Fail-closed operational alerts, Telegram bot control interface, rate limiting, and structured JSON telemetry"
     ],
-    stack: ["Python 3.11", "Asyncio", "Docker", "PostgreSQL", "Alembic", "Redis", "REST APIs", "Telegram API"],
+    stack: [
+      "Python 3.11",
+      "Asyncio",
+      "Docker",
+      "PostgreSQL",
+      "Alembic",
+      "Redis",
+      "REST APIs",
+      "Telegram API"
+    ],
     links: [
       {
         label: "GitHub Repository",
@@ -127,7 +145,15 @@ export const projects = [
       "Database-enforced Row-Level Security (RLS) fail-closed policies with least-privilege roles",
       "Immutable append-only audit event trails and deterministic chain-adapter decoupling"
     ],
-    stack: ["NestJS", "Next.js", "TypeScript", "PostgreSQL RLS", "Redis", "TypeORM", "Docker"],
+    stack: [
+      "NestJS",
+      "Next.js",
+      "TypeScript",
+      "PostgreSQL RLS",
+      "Redis",
+      "TypeORM",
+      "Docker"
+    ],
     links: [
       {
         label: "Architecture case study",
